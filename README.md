@@ -56,4 +56,4 @@ If you use this code, please cite the paper **[AUTHORS: add the full reference o
 
 ## Licence
 
-**[AUTHORS: choose a licence for the code, e.g. MIT, and add a LICENSE file.]**
+The code is released under the MIT License (see `LICENSE`). MAST-Data is not included and remains under its own CC BY 4.0 licence.
