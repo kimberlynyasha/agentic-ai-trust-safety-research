@@ -12,6 +12,7 @@ python src/ml.py                         # detection experiments (about 10 minut
 python src/supp_extra.py                 # all 52 length comparisons and 21 framework pairs
 python src/trust_safety.py               # behavioural trust assessment and safety indicators
 python src/ethics.py                     # accountability and privacy audits (counts only)
+python src/review_extras.py              # review: Magentic clustered bootstrap, user names per framework, leave-one-model-out
 python src/export_folds.py               # writes colab/metagpt_folds.csv (used by the transformer notebook)
 python src/ingest_transformer.py colab/transformer_predictions.csv   # adds the ModernBERT baseline
 python src/summary_repmean.py            # one aggregation for all detectors (mean of 3 repetitions)
