@@ -1,0 +1,44 @@
+mas,llm,src,dst,msgs,words,msgs_per_trace,words_per_trace
+ChatDev,CodeLlama,Chief Executive Officer,Chief Product Officer,300,134593,10.0,4486.433333333333
+ChatDev,CodeLlama,Chief Executive Officer,Chief Technology Officer,300,96899,10.0,3229.9666666666667
+ChatDev,CodeLlama,Chief Executive Officer,Counselor,90,26781,3.0,892.7
+ChatDev,CodeLlama,Chief Product Officer,Chief Executive Officer,330,169809,11.0,5660.3
+ChatDev,CodeLlama,Chief Technology Officer,Chief Executive Officer,300,107560,10.0,3585.3333333333335
+ChatDev,CodeLlama,Code Reviewer,Programmer,90,29539,3.0,984.6333333333333
+ChatDev,CodeLlama,Programmer,Chief Technology Officer,63,28474,2.1,949.1333333333333
+ChatDev,CodeLlama,Programmer,Code Reviewer,90,50510,3.0,1683.6666666666667
+ChatDev,CodeLlama,Programmer,Software Test Engineer,63,22498,2.1,749.9333333333333
+ChatDev,GPT-4o,Chief Executive Officer,Chief Product Officer,132,27057,1.0153846153846153,208.13076923076923
+ChatDev,GPT-4o,Chief Executive Officer,Chief Technology Officer,52,8735,0.4,67.1923076923077
+ChatDev,GPT-4o,Chief Executive Officer,Counselor,130,31708,1.0,243.90769230769232
+ChatDev,GPT-4o,Chief Product Officer,Chief Executive Officer,265,113156,2.0384615384615383,870.4307692307692
+ChatDev,GPT-4o,Chief Technology Officer,Chief Executive Officer,135,25151,1.0384615384615385,193.46923076923076
+ChatDev,GPT-4o,Code Reviewer,Programmer,390,121979,3.0,938.3
+ChatDev,GPT-4o,Programmer,Chief Technology Officer,270,126397,2.076923076923077,972.2846153846153
+ChatDev,GPT-4o,Programmer,Code Reviewer,390,181968,3.0,1399.753846153846
+ChatDev,GPT-4o,Programmer,Software Test Engineer,31,11720,0.23846153846153847,90.15384615384616
+ChatDev,Qwen,Chief Executive Officer,Chief Product Officer,960,257502,10.0,2682.3125
+ChatDev,Qwen,Chief Executive Officer,Chief Technology Officer,960,282834,10.0,2946.1875
+ChatDev,Qwen,Chief Executive Officer,Counselor,288,87347,3.0,909.8645833333334
+ChatDev,Qwen,Chief Product Officer,Chief Executive Officer,1056,352022,11.0,3666.8958333333335
+ChatDev,Qwen,Chief Technology Officer,Chief Executive Officer,960,292260,10.0,3044.375
+ChatDev,Qwen,Code Reviewer,Programmer,288,180215,3.0,1877.2395833333333
+ChatDev,Qwen,Programmer,Chief Technology Officer,210,115940,2.1875,1207.7083333333333
+ChatDev,Qwen,Programmer,Code Reviewer,288,188331,3.0,1961.78125
+ChatDev,Qwen,Programmer,Software Test Engineer,63,36646,0.65625,381.7291666666667
+MetaGPT,Claude,Human,SimpleCoder,100,2832,1.0,28.32
+MetaGPT,Claude,SimpleCoder,SimpleTester,100,12417,1.0,124.17
+MetaGPT,Claude,SimpleReviewer,SimpleTester,200,52250,2.0,522.5
+MetaGPT,Claude,SimpleTester,SimpleReviewer,200,33878,2.0,338.78
+MetaGPT,CodeLlama,Human,SimpleCoder,100,3552,1.0,35.52
+MetaGPT,CodeLlama,SimpleCoder,SimpleTester,100,47370,1.0,473.7
+MetaGPT,CodeLlama,SimpleReviewer,SimpleTester,200,126884,2.0,1268.84
+MetaGPT,CodeLlama,SimpleTester,SimpleReviewer,200,113097,2.0,1130.97
+MetaGPT,GPT-4o,Human,SimpleCoder,130,4521,1.0,34.776923076923076
+MetaGPT,GPT-4o,SimpleCoder,SimpleTester,130,19614,1.0,150.87692307692308
+MetaGPT,GPT-4o,SimpleReviewer,SimpleTester,257,36186,1.976923076923077,278.3538461538462
+MetaGPT,GPT-4o,SimpleTester,SimpleReviewer,257,39034,1.976923076923077,300.26153846153846
+MetaGPT,Qwen,Human,SimpleCoder,100,2780,1.0,27.8
+MetaGPT,Qwen,SimpleCoder,SimpleTester,100,12844,1.0,128.44
+MetaGPT,Qwen,SimpleReviewer,SimpleTester,200,29753,2.0,297.53
+MetaGPT,Qwen,SimpleTester,SimpleReviewer,200,30728,2.0,307.28
